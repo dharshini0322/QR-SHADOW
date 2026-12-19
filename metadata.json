@@ -1,0 +1,6 @@
+{
+  "name": "QR SHADOW",
+  "description": "AI-powered malicious QR code detection and threat intelligence platform with Shadow Trace forensics, bilingual explanations, persistent SQLite history, and security reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
